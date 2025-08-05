@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee detail</title>
+</head>
+<body>
+<h2>{{ employee.name }} {{ employee.surname }}</h2>
+<p><strong>Phone:</strong> {{ employee.phone }}</p>
+<p><strong>Address:</strong> {{ employee.address }}</p>
+
+<a href="{% url 'employee_update' employee.pk %}" class="btn btn-primary btn-sm">Update</a>
+<a href="{% url 'employee_delete' employee.pk %}" class="btn btn-danger btn-sm">Delete</a>
+<a href="{% url 'home' %}" class="btn btn-secondary btn-sm">Back to list</a>
+
+</body>
+</html>

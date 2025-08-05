@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deal</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirm Delete</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+
+<h1 class="mb-4">Confirm Delete</h1>
+
+<p>Aniq ochirmoqchimisiz ?</p>
+
+<ul class="list-group mb-3">
+    <li class="list-group-item"><strong>User:</strong> {{ deal.id_user.name }}</li>
+    <li class="list-group-item"><strong>Room:</strong> {{ deal.id_room.title }}</li>
+</ul>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Yes, delete</button>
+    <a href="{% url 'home' %}" class="btn btn-secondary">Cancel</a>
+</form>
+
+</body>
+</html>
+
+</body>
+</html>

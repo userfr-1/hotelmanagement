@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Room_detail</title>
+</head>
+<body>
+<h2>{{ room.title }}</h2>
+<p>Price: {{ room.price }}</p>
+<p>Type: {{ room.id_room_type }}</p>
+<p>Size: {{ room.id_room_size }}</p>
+<p>Employee: {{ room.id_employee }}</p>
+<p>Active: {{ room.is_activ }}</p>
+
+<a href="{% url 'room_update' room.pk %}">Update</a>
+<a href="{% url 'room_delete' room.pk %}">Delete</a>
+<a href="{% url 'home' %}" class="btn btn-secondary"> orqaga</a>
+
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Roomsize</title>
+</head>
+<body>
+<h2>Room Size Form</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a href="{% url 'home' %}" class="btn btn-secondary">Back to list</a>
+</form>
+
+</body>
+</html>

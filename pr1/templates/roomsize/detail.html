@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Roomsize</title>
+</head>
+<body>
+<h2>Room Size Detail</h2>
+<p><strong>Title:</strong> {{ roomsize.title }}</p>
+<p><strong>Description:</strong> {{ roomsize.dic }}</p>
+
+<a href="{% url 'roomsize_update' roomsize.pk %}" class="btn btn-warning">Edit</a>
+<a href="{% url 'roomsize_delete' roomsize.pk %}" class="btn btn-danger">Delete</a>
+<a href="{% url 'home' %}" class="btn btn-secondary">Back to list</a>
+
+</body>
+</html>

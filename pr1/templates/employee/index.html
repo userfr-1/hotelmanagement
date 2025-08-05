@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee</title>
+</head>
+<body>
+<h2>Employees</h2>
+<a href="{% url 'employee_add' %}" class="btn btn-success btn-sm mb-2">+ Add Employee</a>
+<ul class="list-group mb-4">
+  {% for emp in employees %}
+    <li class="list-group-item">
+      <a href="{% url 'employee_detail' emp.pk %}">
+        {{ emp.name }} {{ emp.surname }}
+      </a>
+    </li>
+  {% empty %}
+    <li class="list-group-item">No employees found.</li>
+  {% endfor %}
+</ul>
+
+</body>
+</html>

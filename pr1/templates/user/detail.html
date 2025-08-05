@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User detail</title>
+</head>
+<body>
+<h2>{{ user.name }} {{ user.surname }}</h2>
+<p>ID: {{ user.seria_id }}</p>
+<p>Phone: {{ user.phone }}</p>
+
+<a href="{% url 'user_update' user.pk %}">Update</a> |
+<a href="{% url 'user_delete' user.pk %}">Delete</a> |
+<a href="{% url 'home' %}">Orqaga</a>
+
+</body>
+</html>

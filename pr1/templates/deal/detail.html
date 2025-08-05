@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deal</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deal Detail</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+
+<h1 class="mb-4">Deal Detail</h1>
+
+<ul class="list-group mb-4">
+    <li class="list-group-item"><strong>User:</strong> {{ deal.id_user.name }}</li>
+    <li class="list-group-item"><strong>Room:</strong> {{ deal.id_room.title }}</li>
+    <li class="list-group-item"><strong>Start:</strong> {{ deal.start_time }}</li>
+    <li class="list-group-item"><strong>End:</strong> {{ deal.end_time }}</li>
+</ul>
+
+<a href="{% url 'deal_update' deal.pk %}" class="btn btn-warning">Edit</a>
+<a href="{% url 'deal_delete' deal.pk %}" class="btn btn-danger">Delete</a>
+<a href="{% url 'home' %}" class="btn btn-secondary">Back to Index</a>
+
+</body>
+</html>
+
+</body>
+</html>

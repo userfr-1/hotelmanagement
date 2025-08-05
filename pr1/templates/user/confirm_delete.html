@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+<h3>Aniq ochirmoqchimisiz {{ user.name }} {{ user.surname }}?</h3>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Yes, Delete</button>
+</form>
+<a href="{% url 'user_detail' user.pk %}">Cancel</a>
+</body>
+</html>
